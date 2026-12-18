@@ -1,0 +1,38 @@
+/* Ajustes de V6, después del estilo original. */
+[hidden]{display:none!important}
+.frame:before,.frame:after{display:none}
+.hero .frame{border:none;background:radial-gradient(ellipse,rgba(0,0,0,.50),transparent 68%);box-shadow:none;backdrop-filter:none}
+.hero .frame img{height:auto;filter:drop-shadow(0 5px 13px rgba(0,0,0,.52))}
+.price small{display:inline;font-weight:400}
+.full-price{display:flex;align-items:baseline;gap:.45em;flex-wrap:wrap;font-size:16px;margin:4px 0 0;color:#fff}
+.full-price strong{font-size:1.2em;color:var(--yellow)}
+.full-price del,.choice del{color:#c4c0c6;font-size:.94em}
+.full-price-label{font-size:13px;color:#d1cdd3}
+.saving{font-size:13px;color:#ffde59;font-weight:600;margin:5px 0 0}
+.course .saving{flex:none}
+.choice label{cursor:pointer}
+.choice input{margin-top:4px}
+.choice select{min-width:0;max-width:100%}
+.quote-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.quote-actions .btn{font-size:14px}
+button:disabled{opacity:.45;cursor:not-allowed}
+#copy-status{font-size:13px;margin:8px 0 0}
+#cc-consent{position:fixed;z-index:60;bottom:78px;left:16px;right:16px;background:#262326;border:1px solid #ffffff4d;box-shadow:0 8px 35px #0009;padding:18px 20px;border-radius:12px;max-width:650px;margin:0 auto;color:white}
+#cc-consent p{font-size:14px;margin:0 0 12px;line-height:1.5}
+#cc-consent h2{font-size:17px;margin:0 0 8px}
+#cc-consent a{text-decoration:underline}
+#cc-consent .consent-actions{display:flex;flex-wrap:wrap;gap:10px}
+#cc-consent .btn{font-size:13px;padding:10px 15px}
+.privacy-link{background:none;color:inherit;border:0;text-decoration:underline;padding:0;cursor:pointer;font:inherit}
+.privacy-copy{max-width:800px}
+.privacy-copy h2{font-size:25px;margin-top:34px}
+@media(max-width:900px){.menu-toggle{display:block;background:transparent;color:white;border:1px solid #777;border-radius:5px;padding:9px}nav .links{display:none;position:absolute;top:100%;left:0;right:0;background:#181818;padding:20px;flex-direction:column;align-items:stretch}nav .links.open{display:flex}nav .links a:not(.btn){display:block}}
+@media(max-width:720px){
+  .hero .frame{display:none}
+  .pause{top:12px;right:12px;bottom:auto;z-index:2}
+  .hero:has(.pause) .wrap{padding-top:70px}
+  .course-image{height:120px}
+  .quote-actions .btn{width:100%}
+  #cc-consent{padding:14px;bottom:76px}
+  #cc-consent .consent-actions .btn{flex:1}
+}
