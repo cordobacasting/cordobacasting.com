@@ -1,0 +1,38 @@
+CÓRDOBA CASTING — V8 BORRADOR
+============================
+Versión independiente para revisión. No publicada.
+
+V8: nueva página de inicio, navegación adaptativa, selector de cursos,
+cotizador sincronizado y formulario de solicitud, galería inicial de trabajos
+con el monólogo de YouTube u19NDeHViEs (desde el segundo 13), sección del trayecto
+profesional, lista de interés 2027 y fotografía. Conserva las 11 páginas y las
+rutas, sitemap, metadatos, programas y medición opcional de V7.
+
+PREVISUALIZACIÓN
+Extraer todo el ZIP en una misma carpeta y abrir index.html.
+Para probar enlaces terminados en /, servir la carpeta con un servidor HTTP
+(por ejemplo: python -m http.server 8000) y visitar http://localhost:8000/.
+Los videos de YouTube necesitan conexión. El reproductor externo se carga
+solo a petición del visitante; también hay un enlace directo al video.
+
+FORMULARIO
+En este borrador la solicitud se entrega mediante WhatsApp, con los cursos,
+modalidades de pago, descuentos y datos de contacto. Hay que enviar el mensaje
+en WhatsApp: la web NO registra ninguna solicitud en una base de datos todavía.
+La selección del cotizador se conserva durante la sesión de navegación; los
+datos personales del formulario no se guardan localmente.
+
+Integración pendiente: configurar assets/lead-config.js con un endpoint de
+registro HTTPS o del mismo sitio. El backend debe validar todos los campos,
+recalcular en servidor precios y descuentos con el catálogo vigente, limitar
+abusos, almacenar datos de forma privada y devolver { "ok": true } solamente
+cuando el registro haya persistido. No colocar claves privadas en el frontend.
+Actualizar la política de privacidad antes de activar el registro.
+El panel administrativo y la gestión de vacantes aún no están implementados.
+
+VALIDACIÓN
+- 53 combinaciones de cotización y estado vacío comprobados.
+- Enlaces internos, 11 rutas, canonicals, sitemap y JSON-LD comprobados.
+- Selector, sincronización, formularios y seguimiento probados con DOM simulado.
+- Falta comprobar diseño en un navegador real y reproducción externa de YouTube
+  antes de publicar en el dominio.

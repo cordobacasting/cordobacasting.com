@@ -103,7 +103,18 @@
     const {signature,...payload}=q;
     if(track('QuoteGenerated',payload,true))seenQuotes.add(signature);
   }
-  window.CCMarketing={withReference,quote};
+  function contact(source,q) {
+    if(q)quote(q);
+    const payload=q?{content_ids:q.content_ids,content_name:q.content_name,value:q.value,currency:q.currency,contact_source:source}:{contact_source:source};
+    track('Contact',payload);
+  }
+  function lead(q) {
+    if(q)quote(q);
+    const payload=q?{content_ids:q.content_ids,content_name:q.content_name,value:q.value,currency:q.currency}:{};
+    track('Lead',payload);
+    gaEvent('generate_lead',q?{value:q.value,currency:q.currency,course_ids:q.content_ids.join(',')}:{}); 
+  }
+  window.CCMarketing={withReference,quote,contact,lead,reference};
   if(banner){
     banner.querySelector('[data-consent="accepted"]').addEventListener('click',()=>choose('accepted'));
     banner.querySelector('[data-consent="rejected"]').addEventListener('click',()=>choose('rejected'));
