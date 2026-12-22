@@ -37,7 +37,7 @@
     if(!accepted||gaInitialized)return;
     window['ga-disable-'+GA]=false;
     window.dataLayer=window.dataLayer||[];
-    window.gtag=function(){window.dataLayer.push(Array.from(arguments));};
+    window.gtag=function(){window.dataLayer.push(arguments);};
     window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     window.gtag('consent','update',{analytics_storage:'granted'});
     window.gtag('js',new Date());
