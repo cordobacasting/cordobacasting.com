@@ -1,0 +1,104 @@
+/* V8.1 — identidad cinematográfica. Conserva íntegramente el layout V8. */
+:root {
+  color-scheme:dark;
+  --ink:#f6f2ed;
+  --paper:#191818;
+  --white:#242222;
+  --line:#3c3737;
+  --soft:#c6bfc0;
+  --accent:#f1a6a6;
+}
+body {background:#191818;color:var(--ink)}
+.skip {background:#fff;color:#171414}
+.section-head>p,.course-content>p,.about-layout p,.path-home .muted,.next .muted,.faq-grid>div>p:not(.eyebrow),.faq details p {color:var(--soft)}
+.eyebrow,.about-layout .eyebrow {color:var(--yellow)}
+.primary {background:#a33840;color:white}
+.primary:hover {background:#b6434b}
+.yellow {color:#191414;background:var(--yellow)}
+.yellow:hover {background:#ffe77d}
+.outline {color:var(--yellow);border-color:#8d7950;background:transparent}
+.outline:hover {background:#ffde5915}
+.text-link,.path-link {color:var(--yellow)}
+.proof {background:#822c34}
+.courses-section {background:#191818}
+.course-tabs button {background:#292525;border-color:#3f3839;color:#f4efed}
+.course-tabs button:hover {background:#393031}
+.course-tabs button span {color:#c5b9b9}
+.course-tabs button[aria-selected=true] {background:#a33840;border-color:#c45058;color:#fff}
+.course-tabs button[aria-selected=true] span {color:#fff0ed}
+.course-panel {background:#242121;border-color:#423a3a}
+.mode-label {color:#221917}
+.course-facts>div {border-color:#433c3c}
+.course-facts span,.monthly {color:#c2b7b7}
+.feature-list li {color:#e9e2e1}
+.feature-list li:before,.course-price strong {color:var(--yellow)}
+.course-price del {color:#b6aaaa}
+.saving {color:#a7d4bb}
+.plan-card {background:#242020;border:1px solid #453535;box-shadow:0 10px 25px #0003}
+.quote-section {background:#211c1d;border-color:#3c3334}
+.discount-strip {background:#822c34}
+.panel {background:#292525;border-color:#443b3c}
+.choice {border-color:#443a3b}
+.choice label small {color:#c7bbba}
+.choice label del {color:#c7bbba}
+.choice select {background:#191718;border-color:#514345;color:#f2eceb}
+.quote-result {background:#111011;border:1px solid #44383a}
+.lead-form input:not([type=checkbox]),.wait input,.wait select {background:#171515;border-color:#534447;color:#f4eded}
+.lead-form input::placeholder,.wait input::placeholder {color:#a89c9d}
+.lead-form>p,.lead-form .fine {color:#c7bcbc}
+.lead-form .agree a {color:var(--yellow)}
+#lead-status {color:var(--accent)}
+.process>div {border-color:#594648}
+.process span {color:var(--yellow)}
+.process small {color:#c0b4b5}
+.experiences {background:#131313}
+.about {background:#1d191a}
+.about-layout .eyebrow {color:var(--yellow)}
+.path-home {background:radial-gradient(ellipse at 83% 10%,#4a202641,transparent 64%),#171616}
+.path-home>.wrap>h2 {font-size:clamp(36px,5vw,66px);max-width:17em;margin-bottom:20px}
+.path-heading-accent {display:block;color:var(--yellow);font-size:.68em;line-height:1.18;margin-top:7px}
+.path-levels {gap:18px;align-items:stretch;margin-top:35px}
+.path-card.level-card {padding:0;background:#252020;border-color:#4b3a3c;overflow:hidden;gap:0}
+.level-card .level-visual {position:relative;width:100%;height:190px;overflow:hidden;background:#191617}
+.level-visual img {width:100%;height:100%;object-fit:cover;filter:brightness(.8) saturate(.85)}
+.level-visual::after {content:"";position:absolute;inset:0;background:linear-gradient(0deg,#251e1f80,transparent 65%);pointer-events:none}
+.level-duration {position:absolute;z-index:1;left:16px;bottom:15px;padding:7px 12px;font-size:12px;color:#fff;background:#171313bb;border:1px solid #ffffff50;border-radius:6px;font-weight:600}
+.level-card .level-copy {display:flex;flex-direction:column;gap:13px;padding:24px;width:100%;flex:1}
+.level-card .level-title {margin:0;line-height:1.12;letter-spacing:-.025em;color:#fff}
+.level-title .level-program {display:block;font-size:clamp(19px,2vw,25px);text-transform:uppercase;line-height:1.08;font-weight:600;letter-spacing:-.035em}
+.level-title strong {display:block;color:var(--yellow);font-size:clamp(36px,4.1vw,54px);font-weight:700;letter-spacing:-.05em;margin-top:7px;line-height:1}
+.level-card .level-subtitle {font-size:15px;color:#f1d6d6!important;font-weight:600;line-height:1.4}
+.level-card p:not(.path-kicker) {color:#c8bcbe;font-size:14px}
+.level-card .btn {margin-top:auto;width:100%;justify-content:space-between}
+.path-home .actions>.btn:not(.outline) {background:var(--red)}
+.next {background:#231e1f}
+.next-item {background:#2d2628;border-color:#473b3e}
+.next-item span {color:#c2b6b9}
+.next-item .path-link {color:var(--yellow)}
+.next .wait {background:#292324}
+.wait p {color:#c2b6b9}
+.photo-section {background:#191818}
+.photo-layout,.final-cta {background:#802830}
+.faq {background:#1d1b1c}
+.faq summary:after {color:var(--yellow)}
+.mobile-bar {background:#211d1e;border-color:#473b3d}
+@media(max-width:850px){
+ .level-card .level-copy {padding:19px}
+ .level-card .level-visual {height:150px}
+ .level-title .level-program {font-size:18px}
+}
+@media(max-width:620px){
+ .path-home>.wrap>h2 {font-size:36px}
+ .level-card .level-visual {height:185px}
+ .level-card .level-copy {padding:23px}
+ .level-title .level-program {font-size:24px}
+ .level-title strong {font-size:52px}
+}
+@media(min-width:621px) and (max-width:800px){
+ .path-levels{grid-template-columns:1fr}
+ .path-card.level-card{display:grid;grid-template-columns:minmax(0,40%) minmax(0,60%)}
+ .level-card .level-visual{height:100%;min-height:230px}
+ .level-card .level-copy{padding:25px}
+ .level-title .level-program{font-size:22px}
+ .level-title strong{font-size:47px}
+}

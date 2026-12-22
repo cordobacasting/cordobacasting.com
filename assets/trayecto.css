@@ -31,3 +31,12 @@
 .next-item .path-link{display:inline-block;margin-top:8px;color:#ffde59;text-decoration:underline;font-size:13px}
 @media(max-width:1060px){header .menu-toggle{display:block;background:transparent;color:white;border:1px solid #777;border-radius:5px;padding:9px}header nav .links{display:none;position:absolute;top:100%;left:0;right:0;background:#181818;padding:20px;flex-direction:column;align-items:stretch}header nav .links.open{display:flex}}
 @media(max-width:720px){.path-hero-grid,.path-location,.path-modules{grid-template-columns:1fr;gap:22px}.path-hero{padding:25px 0 38px}.path-crumb{margin-bottom:22px}.path-image{max-height:280px;aspect-ratio:16/9}.path-card,.path-module{padding:20px}.path-stats{gap:15px}.path-stats div{flex:1 1 95px}.path-page .actions .btn{width:100%}}
+
+/* V8.1 — nombre de cada curso visible, con subtítulo académico independiente. */
+.path-card .level-title {font-size:23px;line-height:1.13;margin-bottom:13px;letter-spacing:-.025em;color:white}
+.level-title span {display:block;text-transform:uppercase;font-size:20px;font-weight:600;line-height:1.18}
+.level-title strong {display:block;color:#ffde59;font-size:clamp(35px,4vw,50px);letter-spacing:-.05em;line-height:1.02;margin-top:7px}
+.path-card>p.level-subtitle {font-weight:600;color:#f0d4d3;flex:none;margin:0 0 12px;line-height:1.4}
+.path-hero h1.level-page-title {font-size:clamp(37px,5vw,66px);line-height:1.06;letter-spacing:-.045em}
+.level-page-title strong {display:block;font-size:1.16em;color:#ffde59;line-height:1;margin-top:.2em}
+.level-page-subtitle {font-size:clamp(19px,2.4vw,26px);font-weight:600;color:#f2cdcd;margin:0 0 16px;line-height:1.3}

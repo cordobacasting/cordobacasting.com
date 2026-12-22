@@ -1,6 +1,8 @@
-CÓRDOBA CASTING — V8 BORRADOR
+CÓRDOBA CASTING — V8.1 BORRADOR
 ============================
 Versión independiente para revisión. No publicada.
+
+V8.1: paleta predominantemente negra, carbón y rojo oscuro; cursos de verano con el selector original de V8; presentación destacada de Actuación frente a cámara Nivel 1, Nivel 2 y Nivel 3 en el inicio, página del trayecto y programas individuales.
 
 V8: nueva página de inicio, navegación adaptativa, selector de cursos,
 cotizador sincronizado y formulario de solicitud, galería inicial de trabajos
