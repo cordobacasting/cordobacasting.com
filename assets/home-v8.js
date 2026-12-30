@@ -1,7 +1,7 @@
 (() => {
   const $ = (s, el=document)=>el.querySelector(s), $$=(s,el=document)=>Array.from(el.querySelectorAll(s));
   const tabs=$$('[data-course-tab]'), panels=$$('[data-panel]'), choices=$$('[data-add]');
-  const names=['estilos-de-actuacion','actuacion-online','improvisacion','monologos'];
+  const names=['estilos-de-actuacion','actuacion-online','improvisacion','monologos','taller-de-escenas'];
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const money=n=>'$'+new Intl.NumberFormat('es-AR',{maximumFractionDigits:0}).format(n);
   const pref=new URLSearchParams(location.search).get('curso');
@@ -37,7 +37,7 @@
       });
     }
     if($('#mini-total'))$('#mini-total').textContent=current?money(current.value)+' total':'A partir de $45.000 por mes';
-    if($('#mini-savings'))$('#mini-savings').textContent=current?selected.length+' '+(selected.length===1?'curso seleccionado':'cursos seleccionados')+' · Ver desglose de pagos':'10% OFF con 2 cursos · 15% con 3 · 20% con 4';
+    if($('#mini-savings'))$('#mini-savings').textContent=current?selected.length+' '+(selected.length===1?'curso seleccionado':'cursos seleccionados')+' · Ver desglose de pagos':'10% OFF con 2 cursos · 15% con 3 · 20% con 4 o más';
     choices.forEach((b,i)=>{
       const on=window.CCQuote?.selected(i);b.setAttribute('aria-pressed',String(!!on));b.textContent=on?'Quitar de mi plan −':'Agregar a mi plan +';
       b.classList.toggle('outline',!!on);b.classList.toggle('primary',!on);

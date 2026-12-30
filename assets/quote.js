@@ -4,7 +4,8 @@
     {id:'estilos-de-actuacion',name:'Seminario de estilos de actuación',monthly:65000,full:110000},
     {id:'actuacion-online',name:'Actuación frente a cámara online intensivo',monthly:45000,full:80000},
     {id:'improvisacion',name:'Taller de improvisación',monthly:45000,full:75000},
-    {id:'monologos',name:'Taller de monólogos',monthly:0,full:60000}
+    {id:'monologos',name:'Taller de monólogos',monthly:0,full:60000},
+    {id:'taller-de-escenas',name:'Taller intensivo de escenas',monthly:55000,full:95000}
   ];
   const money = n => '$' + new Intl.NumberFormat('es-AR',{maximumFractionDigits:0}).format(n);
   const state = courses.map(c => ({...c,on:false,mode:'full'}));
@@ -27,7 +28,7 @@
     clearTimeout(quoteTimer);
     try{window.sessionStorage?.setItem('cc_verano2027_plan',JSON.stringify(state.map(c=>({id:c.id,on:c.on,mode:c.mode}))));}catch{}
     const chosen=state.filter(c=>c.on);
-    const discount=[0,0,.10,.15,.20][chosen.length];
+    const discount=[0,0,.10,.15,.20][Math.min(chosen.length,4)];
     let firstBase=0, secondBase=0, listBase=0;
     chosen.forEach(c=>{
       listBase+=c.monthly?c.monthly*2:c.full;
